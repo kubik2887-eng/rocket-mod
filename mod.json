@@ -1,1 +1,12 @@
 
+{
+	"geode": "6.1.0",
+	"gd": {
+		"android": "2.2081"
+	},
+	"id": "myname.rocket_inventory",
+	"name": "Rocket Launcher & Inventory",
+	"version": "v1.0.0",
+	"developer": "MyName",
+	"description": "Добавляет инвентарь и ракетницу в уровень!"
+}
